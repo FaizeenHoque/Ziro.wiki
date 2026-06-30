@@ -130,8 +130,10 @@ Ziro uses a modal editing system, similar to Vim. There are three modes:
 | Key | From | To |
 | --- | ---- | -- |
 | `i` | Normal | Insert |
-| `Esc` | Any | Normal |
+| `Esc` | Insert | Normal |
 | `:` | Normal | Command |
+| `Esc` or `Enter` | Command | Normal |
+
 ---
 
 ## Navigation
@@ -140,10 +142,10 @@ Arrow keys work in both Normal and Insert mode.
 
 | Key | Action |
 | --- | ------ |
-| `↑`, `K` | Move up |
-| `↓`, `J` | Move down |
-| `←`, `H` | Move left |
-| `→`, `L` | Move right |
+| `↑` | Move up |
+| `↓` | Move down |
+| `←` | Move left |
+| `→` | Move right |
 
 ---
 
