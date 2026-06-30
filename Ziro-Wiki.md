@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Ziro Wiki</h1>
 <h2>Installation</h2>
 <p>Ziro is currently only supported on <strong>Linux</strong>. Tested on Arch Linux. Other distros may work but are untested.</p>
 <blockquote>
